@@ -230,3 +230,61 @@ Do not rerun experiments, modify the genesis prompt, or implement the bonus yet.
 
 
 Respond in Hebrew.
+
+Read AGENTS.md, plan.md, findings.md, and the completed mandatory notebook.
+
+
+
+Implement the optional by-hand bonus from the assignment.
+
+
+
+Requirements:
+
+- Preserve the mandatory-complete Git tag and all mandatory submission files.
+- Create a separate notebook named maple_court_bonus.ipynb.
+- Do not overwrite maple_court.ipynb or modify genesis_prompt.txt.
+- Create an improved prompt by adding exactly one rule to the original prompt:
+
+  "Increase the urgency by one level when a resident's vulnerability, such as infancy or advanced age, makes the reported problem significantly more serious. The maximum urgency level is now."
+- Keep the rest of the original prompt unchanged.
+- Reuse the same model, dataset, evaluators, and experiment settings.
+- Run only the new by-hand experiment when the bonus notebook is executed in Colab.
+- Compare its results against the existing genesis experiment without rerunning genesis or always-now.
+- Compare both evaluation metrics and the number of early and late mistakes.
+- Identify corrected mistakes, remaining mistakes, and regressions across all 16 training examples.
+- Pay particular attention to the Dana and Walter cases.
+- Use only the 16 train examples. Never evaluate holdout.
+- Prepare a separate bonus_findings.md after actual results are available.
+
+Perform local checks without external API calls.
+
+
+
+Append this prompt verbatim to prompt.md.
+
+
+
+Do not execute the experiment, commit, push, or make the repository public yet.
+
+
+
+Respond in Hebrew and wait for approval.
+
+Approved.
+
+Verify that the bonus notebook has all the required dependencies and access to the saved genesis results.
+
+Append this prompt verbatim to prompt.md.
+
+Commit and push the bonus notebook and updated prompt.md to GitHub.
+
+Preserve the mandatory-complete tag and all mandatory submission files unchanged, except for the required prompt.md append.
+
+Keep the repository private.
+
+Do not execute any experiments.
+
+Provide the direct Colab link for the bonus notebook and specify which files I need to upload manually.
+
+Respond in Hebrew.

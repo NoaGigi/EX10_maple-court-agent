@@ -1,0 +1,159 @@
+We are working on the "Is It Urgent?" assignment for an AI agent design and development course.
+
+
+
+The current working directory is the project root. All required materials are already located here. Do not create another project directory.
+
+### 1. Project setup
+
+- Extract the supplied ZIP archive without modifying the original files.
+- Initialize a local Git repository if one does not already exist.
+- Create a `.gitignore` to exclude secrets, credentials, caches, and temporary files.
+- Create `prompt.md` and record this prompt verbatim.
+
+### 2. Understand the assignment
+
+- Read the assignment instructions and both lecture presentations.
+- Read `genesis_prompt.txt` without modifying it.
+- Review only the 16 training examples in `messages.csv`. Do not analyze the holdout examples.
+- Identify potential unwritten rules supported by multiple training examples.
+- Identify the reference notebooks used in class.
+
+### 3. Report
+
+Provide a concise summary of:
+
+- Assignment requirements.
+- Required deliverables.
+- Recommended implementation sequence.
+- Instructor requirements versus proposed implementation decisions.
+- Missing information or blockers.
+
+### Constraints
+
+- Follow the instructor's approach and keep the solution simple.
+- Do not write implementation code yet.
+- Do not modify the genesis prompt.
+- Do not run experiments or make API calls.
+- Do not create or publish a remote GitHub repository yet.
+- Do not use additional agents or expensive reviews unless explicitly requested.
+- Do not invent missing information.
+
+wait for my approval before proceeding.
+
+The initial setup and assignment analysis are approved.
+
+
+
+Before implementation, complete the following tasks:
+
+### 1. Review the instructor's reference notebooks
+
+Repository:\
+[https://github.com/ronihorowitz/self-improving-agent](https://github.com/ronihorowitz/self-improving-agent)
+
+
+
+Review:
+
+- 1-upload-examples.ipynb
+- 2-first-experiment.ipynb
+
+Identify:
+
+- The libraries and model used.
+- How the LangSmith dataset and splits are created.
+- How structured output is implemented.
+- How evaluators are defined.
+- How experiments are executed and results are retrieved.
+
+Explain how these patterns should be adapted to our assignment. Prefer the instructor's existing implementation patterns over unnecessary alternatives.
+
+
+
+If the notebooks are inaccessible, report the blocker rather than guessing.
+
+### 2. Create AGENTS.md
+
+Include these project rules:
+
+- Prefer simple solutions and minimal dependencies.
+- Follow the instructor's reference notebooks.
+- Avoid unnecessary tool calls and repeated file reads.
+- Do not use additional agents or expensive reviews unless explicitly requested.
+- Perform normal self-checks.
+- Never expose API keys or credentials.
+- Preserve the original genesis prompt.
+- Never analyze or evaluate holdout examples.
+- Distinguish instructor requirements from implementation decisions.
+- Keep explanations concise and respond in Hebrew.
+
+### 3. Prepare the implementation plan
+
+Describe the proposed notebook structure, functions, data flow, model choice, evaluator tests, and experiment execution order.
+
+
+
+Verify the existing .gitignore and append this prompt verbatim to prompt.md.
+
+
+
+Do not implement the notebook, run experiments, make model API calls, or publish the repository yet.
+
+
+
+Respond in Hebrew and wait for approval.
+
+
+
+Also review the instructor's AGENTS.md and CLAUDE.md files before creating our own AGENTS.md. Adapt only the relevant guidelines to our assignment.
+
+The implementation plan is approved, with two clarifications:
+
+- Keep the model configurable. Verify its availability and pricing before running the genesis experiment.
+- If an existing LangSmith dataset does not match the expected data, stop with a clear error. Do not delete, overwrite, or duplicate existing examples.
+
+Save the approved implementation plan in a concise `plan.md`, including the instructor's implementation patterns, required evaluator tests, expected baseline scores, and submission requirements.
+
+
+
+Append this prompt verbatim to `prompt.md`.
+
+
+
+Do not implement or execute the notebook yet. I will start a new session for implementation.
+
+
+Read `AGENTS.md` and the approved `plan.md`.
+
+
+
+Implement the complete Google Colab notebook according to the approved plan and the instructor's reference implementation.
+
+
+
+Requirements:
+
+- Preserve the original dataset and genesis prompt.
+- Include all required evaluator tests.
+- Make the notebook runnable from a fresh Colab session.
+- Keep the implementation simple and clearly documented.
+- Perform local syntax and evaluator checks without external API calls.
+- Do not execute LangSmith experiments or call the model yet.
+- Do not publish the GitHub repository yet.
+- Append this prompt verbatim to `prompt.md`.
+
+Report the files created, checks performed, results, and any remaining blockers.
+
+
+
+Respond in Hebrew and wait for approval before executing the notebook.
+Check the current Git status and commit history.
+
+Verify that no secrets or credentials are included. Append this prompt verbatim to `prompt.md`.
+
+Create a local Git commit containing the current project files with the message "Implement initial Maple Court evaluation notebook".
+
+Do not push or publish the repository.
+
+Respond in Hebrew.

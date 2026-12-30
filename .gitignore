@@ -1,0 +1,17 @@
+.env*
+*.pem
+*.key
+*credentials*
+*secrets*
+.venv/
+__pycache__/
+.cache/
+.ipynb_checkpoints/
+*.pyc
+*.tmp
+*.log
+*~
+
+/*.pptx
+/*.pdf
+/is-it-urgent.zip

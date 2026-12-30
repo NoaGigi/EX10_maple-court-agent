@@ -288,3 +288,31 @@ Do not execute any experiments.
 Provide the direct Colab link for the bonus notebook and specify which files I need to upload manually.
 
 Respond in Hebrew.
+
+Finalize the optional bonus and prepare the assignment for submission.
+
+- Read the executed bonus notebook and LangSmith screenshots.
+- Create bonus_findings.md in Hebrew.
+- Compare genesis and by-hand using both metrics.
+- Explain the corrected Dana and Walter cases, the Helen regression, and the remaining mistakes.
+- Verify all findings against the actual outputs.
+- Explain whether the improvement hypothesis was achieved.
+- Preserve the mandatory notebook, findings.md, original genesis prompt, and mandatory-complete Git tag.
+- Append this prompt verbatim to prompt.md.
+- Verify all submission requirements against the original assignment instructions.
+- Scan the repository and Git history for exposed secrets, credentials, and private information.
+- Commit and push the completed bonus.
+
+Do not rerun any experiments or modify the prompts.
+
+
+
+Keep the repository private until I approve publication.
+
+
+
+Provide the final submission checklist and GitHub and Colab links.
+
+
+
+Respond in Hebrew.

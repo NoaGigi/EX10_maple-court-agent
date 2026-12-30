@@ -157,3 +157,15 @@ Create a local Git commit containing the current project files with the message 
 Do not push or publish the repository.
 
 Respond in Hebrew.
+
+Verify that the repository contains no secrets, credentials, or unnecessary course materials.
+
+Check Git author email privacy before publishing.
+
+Create a private GitHub repository named `EX10_maple-court-agent` and push the project to it.
+
+Append this prompt verbatim to `prompt.md` and commit the update.
+
+Provide the GitHub repository URL and the direct Google Colab notebook URL.
+
+Respond in Hebrew.

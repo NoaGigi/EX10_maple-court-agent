@@ -169,3 +169,64 @@ Append this prompt verbatim to `prompt.md` and commit the update.
 Provide the GitHub repository URL and the direct Google Colab notebook URL.
 
 Respond in Hebrew.
+
+Read `AGENTS.md`, `plan.md`, the original assignment instructions, and the executed notebook with its saved outputs.
+
+
+
+Create `findings.md` according to section 6 of the assignment, limited to one page.
+
+
+
+Include:
+
+- A table with the actual scores of both experiments.
+- The number of early and late genesis mistakes.
+- The most concerning mistake and why.
+- At least three unwritten rules, each supported by exact quotes from at least two training messages. Compare all 16 training examples with the original handbook, not only the mistakes.
+- A nontechnical message to Ruth in 2–3 sentences explaining whether the agent is ready to work at night.
+
+Verify that the findings match the notebook outputs and LangSmith screenshots.
+
+
+
+Do not invent evidence or analyze holdout examples.\
+Do not modify the original genesis prompt or overwrite the executed notebook.\
+Do not run experiments or implement the bonus yet.
+
+
+
+Append this prompt verbatim to `prompt.md`.
+
+
+
+Write the findings in Hebrew. Report any discrepancies or missing information and wait for approval before committing or pushing.
+
+I have downloaded the executed notebook with its saved outputs into the project directory.
+
+
+
+Verify that:
+
+- The notebook contains the saved outputs of both experiments.
+- All five genesis mistakes and scores match findings.md.
+- All mandatory submission files are present.
+- No secrets or credentials are exposed.
+
+Append this prompt verbatim to prompt.md.
+
+
+
+Commit and push the completed mandatory assignment to GitHub. Create a Git tag named `mandatory-complete` to preserve this version.
+
+
+
+Keep the repository private for now.
+
+
+
+Do not rerun experiments, modify the genesis prompt, or implement the bonus yet.
+
+
+
+Respond in Hebrew.
